@@ -1,6 +1,6 @@
 Package: rapsimng.decide.nitrogen
 Title: Analyse APSIM Next Generation Simulation Outputs for Nitrogen Decision
-Version: 0.1.2
+Version: 0.1.3
 Authors@R: 
     person("Bangyou", "Zheng", email = "zheng.bangyou@gmail.com", role = c("aut", "cre"))
 Description: Provides functions to analyse Agricultural Production Systems sIMulator ('APSIM') Next Generation simulation outputs to support nitrogen decision under specified environments and management assumptions. The package focuses on transparent, reproducible summarisation of model outputs such as nitrogen requirements, uptake, and efficiency, without performing 'APSIM' simulations, interpreting user intent, or making normative recommendations.
@@ -15,7 +15,7 @@ Imports:
     rlang,
     stats,
     knitr,
-    rapsimng.decide.core (>= 0.1.2)
+    rapsimng.decide.core (>= 0.1.3)
 Suggests:
     here,
     quarto,
